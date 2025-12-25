@@ -1,0 +1,60 @@
+# --------------------
+# Virtual Environment
+# --------------------
+venv/
+.env/
+.venv/
+
+# --------------------
+# Python cache
+# --------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --------------------
+# Jupyter
+# --------------------
+.ipynb_checkpoints/
+
+# --------------------
+# Logs & outputs
+# --------------------
+logs/
+runs/
+tensorboard/
+*.log
+
+# --------------------
+# Model files
+# --------------------
+models/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# --------------------
+# Gym / RL artifacts
+# --------------------
+videos/
+monitor.csv
+
+# --------------------
+# OS files
+# --------------------
+.DS_Store
+Thumbs.db
+
+# --------------------
+# IDE files
+# --------------------
+.vscode/
+.idea/
+
+# --------------------
+# Misc
+# --------------------
+*.tmp
+*.swp
+
